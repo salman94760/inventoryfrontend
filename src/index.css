@@ -1,0 +1,183 @@
+
+#root {
+  width: 100%;
+  max-width: 100%;
+  margin: 0 auto;
+  text-align: center;
+  border-inline: 1px solid var(--border);
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+h1,
+h2 {
+  font-family: var(--heading);
+  font-weight: 500;
+  color: var(--text-h);
+}
+
+h1 {
+  font-size: 56px;
+  letter-spacing: -1.68px;
+  margin: 32px 0;
+  @media (max-width: 1024px) {
+    font-size: 36px;
+    margin: 20px 0;
+  }
+}
+h2 {
+  font-size: 24px;
+  line-height: 118%;
+  letter-spacing: -0.24px;
+  margin: 0 0 8px;
+  @media (max-width: 1024px) {
+    font-size: 20px;
+  }
+}
+p {
+  margin: 0;
+}
+
+code,
+.counter {
+  font-family: var(--mono);
+  display: inline-flex;
+  border-radius: 4px;
+  color: var(--text-h);
+}
+
+code {
+  font-size: 15px;
+  line-height: 135%;
+  padding: 4px 8px;
+  background: var(--code-bg);
+}
+
+
+
+/************/
+.view-card {
+  border-radius: 20px;
+  background: #fff;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.item-img {
+  width: 100%;
+  max-width: 250px;
+  border-radius: 15px;
+  transition: transform 0.3s ease;
+}
+
+.item-img:hover {
+  transform: scale(1.05);
+}
+
+.item-title {
+  font-weight: 700;
+  font-size: 32px;
+}
+
+.item-price {
+  font-size: 28px;
+  font-weight: bold;
+  color: #198754;
+}
+
+.badge {
+  font-size: 14px;
+  border-radius: 20px;
+}
+
+button {
+  border-radius: 10px;
+  font-weight: 500;
+}
+
+
+.page-link {
+  border-radius: 8px !important;
+  margin: 0 3px;
+  border: none;
+  color: #333;
+}
+
+.page-item.active .page-link {
+  background-color: #dc3545;
+  color: #fff;
+  border:none;
+}
+
+.buttoncolor{
+  background-color: #dc3545 !important;
+  border:none !important; 
+  height: 40px;
+}
+
+.buttoncolor:hover{
+  background-color: #fff !important;
+  border:1px solid #dc3545 !important;
+  color:#000 !important; 
+  height: 40px;
+}
+
+.page-link:hover {
+  background-color: #f1f1f1;
+}
+
+.card {
+  border-radius: 15px;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  transition: 0.2s;
+}
+
+h3 {
+  letter-spacing: 1px;
+}
+
+img:hover {
+  transform: scale(1.1);
+  transition: 0.2s;
+}
+
+.action-card {
+  transition: 0.3s;
+  border-radius: 12px;
+}
+
+.action-card:hover {
+  transform: translateY(-5px);
+  background: #f8f9fa;
+}
+.sidebar {
+  width: 230px;
+  min-height: 100vh;
+}
+.sidebar {
+  min-height: 100vh;
+}
+
+.sidebar .nav-link {
+  border-radius: 8px;
+  padding: 10px;
+  transition: 0.3s;
+}
+
+.sidebar .nav-link:hover {
+  background: #495057;
+}
+
+.content {
+  background: #f8f9fa;
+  min-height: 100vh;
+}
+.activesidebar{
+  background: white !important;
+  color: #000 !important;
+  padding: 8px !important;
+}
