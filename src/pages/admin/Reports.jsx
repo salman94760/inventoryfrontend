@@ -3,7 +3,7 @@ import {AppContext} from '../../context/Context';
 import DashboardItems from '../../components/DashboardItems';
 
 export default function Reports() {
-  const {SearchFilter,state,getDashboardData} = useContext(AppContext);
+  const {fetchItems,SearchFilter,state,getDashboardData,downloadPDF,downloadExcel} = useContext(AppContext);
   const [data,setData] = useState([]);
   
   useEffect(() => {
@@ -16,7 +16,7 @@ export default function Reports() {
     }
   }, [state.data]);
 
-  console.log(data);
+  const [page, setPage]     = useState(1);
   const [search, setSearch] = useState("");
   const [unit, setUnit]     = useState("");
   const fromdate            = useRef("");
@@ -71,8 +71,10 @@ export default function Reports() {
       <div className="d-flex justify-content-between align-items-center mb-4">
         <h3 className="fw-bold">📄 Reports</h3>
         <div>
-          <button className="btn btn-danger me-2">📄 PDF</button>
-          <button className="btn btn-success">📊 Excel</button>
+          <button onClick={()=>downloadPDF(data.lowStockItems)}
+          style={{ cursor: "pointer" }} className="btn btn-danger me-2">📄 PDF</button>
+          <button onClick={()=>downloadExcel(data.lowStockItems)}
+          style={{ cursor: "pointer" }} className="btn btn-success">📊 Excel</button>
         </div>
       </div>
 
